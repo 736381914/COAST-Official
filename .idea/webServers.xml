@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="3158a63b-c761-4c75-bb6a-537d6603a6bc" name="zrf">
+        <fileTransfer rootFolder="/home/zrf/Code/SynOOD" accessType="SFTP" host="60.190.253.103" port="22001" sshConfigId="ec28bb5d-b95d-49a8-978c-ca6af83135c8" sshConfig="zrf@60.190.253.103:22001 password">
+          <advancedOptions>
+            <advancedOptions controlEncoding="UTF-8" dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+      <webServer id="6a0e9a19-1708-4a6c-a80f-c7275441457c" name="VLModel">
+        <fileTransfer rootFolder="/home/zrf/code/SynOOD" accessType="SFTP" host="172.19.47.11" port="8855" sshConfigId="4084a29a-ff49-4112-9129-144fe4573745" sshConfig="zrf@172.19.47.11:8855 password">
+          <advancedOptions>
+            <advancedOptions controlEncoding="UTF-8" dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

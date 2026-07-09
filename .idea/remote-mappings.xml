@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteMappingsManager">
+    <list>
+      <list>
+        <remote-mappings server-id="python@sshConfig://zrf@60.190.253.103:22001 password/home/zrf/anaconda3/envs/dreamood/bin/python3.8" />
+      </list>
+    </list>
+  </component>
+</project>

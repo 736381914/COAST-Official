@@ -1,0 +1,100 @@
+0 n01498041 鱼, stingray
+1 n01514859 鸡, hen
+2 n01582220 鸟, magpie
+3 n01608432 鸟, kite
+4 n01616318 鹰, vulture
+5 n01687978 蜥蜴, agama
+6 n01776313 蜘蛛, tick
+7 n01806567 鸟, quail
+8 n01833805 鸟, hummingbird
+9 n01882714 考拉, koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus
+10 n01910747 水母, jellyfish
+11 n01944390 蜗牛, snail
+12 n01985128 龙虾, crayfish, crawfish, crawdad, crawdaddy
+13 n02007558 鸟, flamingo
+14 n02071294 鲸鱼, killer whale, killer, orca, grampus, sea wolf, Orcinus orca
+15 n02085620 狗, Chihuahua
+16 n02114855 狼, coyote, prairie wolf, brush wolf, Canis latrans
+17 n02123045 猫, tabby, tabby cat
+18 n02128385 豹, leopard, Panthera pardus
+19 n02129165 狮子, lion, king of beasts, Panthera leo
+20 n02129604 老虎, tiger, Panthera tigris
+21 n02165456 昆虫, ladybug, ladybeetle, lady beetle, ladybird, ladybird beetle
+22 n02190166 昆虫, fly
+23 n02219486 昆虫, ant, emmet, pismire
+24 n02226429 昆虫, grasshopper, hopper
+25 n02279972 蝴蝶, monarch, monarch butterfly, milkweed butterfly, Danaus plexippus
+26 n02317335 海星, starfish, sea star
+27 n02326432 兔子, hare
+28 n02342885 鼠, hamster
+29 n02363005 鼠, beaver
+30 n02391049 斑马, zebra
+31 n02395406 猪, hog, pig, grunter, squealer, Sus scrofa
+32 n02403003 牛, ox
+33 n02422699 羊, impala, Aepyceros melampus
+34 n02442845 狸, mink
+35 n02444819 狸, otter
+36 n02480855 猩猩, gorilla, Gorilla gorilla
+37 n02510455 熊猫, giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca
+38 n02640242 鱼, sturgeon
+39 n02672831 手风琴, accordion, piano accordion, squeeze box
+40 n02687172 航空母舰, aircraft carrier, carrier, flattop, attack aircraft carrier
+41 n02701002 救护车, ambulance, check
+42 n02730930 围裙, apron
+43 n02769748 背包, backpack, back pack, knapsack, packsack, rucksack, haversack
+44 n02782093 热气球, balloon
+45 n02787622 乐器, banjo
+46 n02793495 木屋, barn
+47 n02799071 棒球, baseball
+48 n02802426 篮球, basketball
+49 n02814860 灯塔, beacon, lighthouse, beacon light, pharos
+50 n02840245 笔记本, binder, ring-binder
+51 n02906734 扫帚, broom
+52 n02948072 蜡烛, candle, taper, wax light
+53 n02980441 城堡, castle
+54 n02999410 铁链, chain
+55 n03014705 木箱, chest
+56 n03028079 教堂, church, church building
+57 n03032252 剧院, cinema, movie theater, movie theatre, movie house, picture palace
+58 n03125729 婴儿床, cradle
+59 n03160309 水库, dam, dike, dyke
+60 n03179701 办公桌, desk
+61 n03220513 穹顶, dome
+62 n03249569 鼓, drum, membranophone, tympan
+63 n03291819 信, envelope
+64 n03384352 叉车, forklift
+65 n03388043 喷泉, fountain
+66 n03450230 婚纱, gown
+67 n03481172 榔头, hammer
+68 n03594734 牛仔裤, jean, blue jean, denim
+69 n03594945 吉普车, jeep, check, landrover
+70 n03627232 绳结, knot
+71 n03642806 笔记本电脑, laptop, laptop computer
+72 n03649909 割草机, lawn mower, mower
+73 n03661043 图书馆, library
+74 n03676483 口红, lipstick, lip rouge
+75 n03724870 面具, mask
+76 n03733281 迷宫, maze, labyrinth
+77 n03759954 话筒, microphone, mike
+78 n03761084 微波炉, microwave, microwave oven
+79 n03773504 导弹, missile
+80 n03804744 钉子, nail
+81 n03916031 香水, perfume, essence
+82 n03938244 枕头, pillow
+83 n04004767 打印机, printer
+84 n04026417 手提袋, purse
+85 n04090263 狙击枪, rifle
+86 n04133789 拖鞋, sandal
+87 n04153751 螺丝, screw
+88 n04296562 乐队, stage
+89 n04330267 火炉, stove
+90 n04371774 秋千, swing
+91 n04404412 电视机, television, television system
+92 n04465501 拖拉机, tractor
+93 n04485082 三脚架, tripod
+94 n04507155 伞, umbrella
+95 n04536866 小提琴, violin, fiddle
+96 n04579432 哨子, whistle
+97 n04606251 沉船, wreck
+98 n07714990 西蓝花, broccoli
+99 n07745940 草莓, strawberry
