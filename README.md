@@ -13,6 +13,7 @@
         <sup>1</sup>Beihang University, <sup>2</sup>State Key Laboratory of Virtual Reality Technology and Systems
     </div>
     <div>
+        <br>
         <p>
             <img src="https://img.shields.io/badge/AAAI-2027-blue" alt="AAAI 2027">
         </p>
@@ -31,6 +32,7 @@
         <img src="demo_figs/Figure_OOD_Detailed_Display_Main.png"  width="100%" height="100%">
         <img src="demo_figs/Figure_OOD_Detailed_Display_Supplement.png"  width="100%" height="100%">
     </div>
+
 
 
 
