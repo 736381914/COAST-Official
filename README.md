@@ -7,7 +7,7 @@
         &emsp;
         <a href='' target='_blank'>Xiaokang Zhang</a><sup>1,2,3</sup>
         &emsp;
-        <a href='https://scholar.google.com/citations?user=ZCoORgoAAAAJ&hl=zh-CN&oi=ao' target='_blank'>Hai-Miao Hu</a><sup>1,2,3</sup>
+        <a href='https://scholar.google.com/citations?user=ZCoORgoAAAAJ&hl=zh-CN&oi=ao' target='_blank'>Hai-Miao Hu</a><sup>1,2,3*</sup>
     </div>
     <div>
         <sup>1</sup>Hangzhou Innovation Institute, Beihang University<br>
