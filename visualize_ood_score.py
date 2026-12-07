@@ -4,6 +4,7 @@ from matplotlib.gridspec import GridSpec
 from matplotlib.ticker import MaxNLocator
 import seaborn as sns
 import pickle
+import matplotlib as mpl
 
 
 def visualize_With_Without_OOD_Score():
@@ -15,6 +16,10 @@ def visualize_With_Without_OOD_Score():
     times_new_roman = fm.FontProperties(fname=font_path[0]).get_name()
     # 全局设置默认字体
     rcParams['font.family'] = times_new_roman
+
+    # 避免使用 Type 3 字体
+    mpl.rcParams["pdf.fonttype"] = 42
+    mpl.rcParams["ps.fonttype"] = 42
 
     # ============ 读取 no reg dict =============
     with open('./visualize_pkl/ood_score_c100_no_reg.pkl', 'rb') as f:
@@ -190,6 +195,9 @@ def visualize_With_Without_OOD_Score():
 
     # 保存图片
     plt.savefig('./visualize/ood_score_reg_no_reg.png', dpi=500, bbox_inches='tight')
+
+    # 保存 PDF
+    plt.savefig('./visualize/ood_score_reg_no_reg.pdf', bbox_inches='tight')
 
 
 if __name__ == '__main__':

@@ -3,6 +3,7 @@ import matplotlib.pyplot as plt
 import matplotlib.colors as mcolors
 from matplotlib import rcParams, font_manager as fm
 from matplotlib.patches import Patch
+import matplotlib as mpl
 
 def visualize_sampler_rate():
 
@@ -13,6 +14,10 @@ def visualize_sampler_rate():
     times_new_roman = fm.FontProperties(fname=font_path[0]).get_name()
     # 全局设置默认字体
     rcParams['font.family'] = times_new_roman
+
+    # 避免使用 Type 3 字体
+    mpl.rcParams["pdf.fonttype"] = 42
+    mpl.rcParams["ps.fonttype"] = 42
 
     # 设置数据
     models = [
@@ -181,7 +186,11 @@ def visualize_sampler_rate():
     # ax.plot(xx2, yy2, transform=ax.transAxes, color='black', lw=1.8, clip_on=False)
 
     plt.tight_layout()
+
+    # 保存图片
     plt.savefig(f'./visualize/sampler_rate.png', dpi=300)
+    # 保存 PDF
+    plt.savefig(f'./visualize/sampler_rate.pdf', dpi=300)
 
 
 if __name__ == '__main__':
