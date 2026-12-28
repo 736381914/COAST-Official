@@ -17,7 +17,7 @@
     <div>
         <br>
         <p>
-            <img src="https://img.shields.io/badge/AAAI-2027-blue" alt="AAAI 2027">
+            <img src="https://img.shields.io/badge/AAAI-2027-blue" alt="AAAI 2027">&nbsp; <img src="https://img.shields.io/badge/ORAL-E11D3F?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEyIDFhOCA4IDAgMSAwIDAgMTYgOCA4IDAgMSAwIDAtMTZaTTEyIDMuNmwxLjY1IDMuMzUgMy43LjU0LTIuNjggMi42MS42NCAzLjY5TDEyIDEyLjA1bC0zLjMxIDEuNzQuNjQtMy42OS0yLjY4LTIuNjEgMy43LS41NFpNNS44IDE2YTkuNSA5LjUgMCAwIDAgNS42IDIuNEw5LjUgMjNsLTIuMS0zLTMuNi42Wk0xOC4yIDE2YTkuNSA5LjUgMCAwIDEtNS42IDIuNGwxLjkgNC42IDIuMS0zIDMuNi42WiIvPjwvc3ZnPg%3D%3D" alt="ORAL">
         </p>
     </div>
     <h2>Framework Illustration</h2>
